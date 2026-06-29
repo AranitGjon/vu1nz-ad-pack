@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="628" viewBox="0 0 1200 628" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <rect width="1200" height="628" fill="#0d1117"/>
+  <rect x="0" y="0" width="1200" height="628" fill="none" stroke="#21262d" stroke-width="2"/>
+  <text x="72" y="110" font-size="30" font-weight="700" fill="#e6edf3" font-family="'Cascadia Code',Consolas,monospace">vu1nz</text>
+  <text x="1128" y="110" font-size="20" fill="#6e7681" text-anchor="end" font-family="'Cascadia Code',Consolas,monospace">// promoted</text>
+  <rect x="72" y="160" width="1056" height="300" rx="14" fill="#010409" stroke="#21262d"/>
+  <circle cx="104" cy="192" r="7" fill="#f85149"/><circle cx="128" cy="192" r="7" fill="#d29922"/><circle cx="152" cy="192" r="7" fill="#3fb950"/>
+  <g font-family="'Cascadia Code',Consolas,monospace" font-size="26">
+    <text x="104" y="252" fill="#7d8590">$ git push origin feature/login</text>
+    <text x="104" y="300" fill="#8b949e">Dependabot ......... <tspan fill="#3fb950">no known CVEs</tspan></text>
+    <text x="104" y="344" fill="#8b949e">CodeQL ............. <tspan fill="#3fb950">no code issues</tspan></text>
+    <text x="104" y="388" fill="#e6edf3">vu1nz .............. <tspan fill="#f85149" font-weight="700">BLOCKED</tspan></text>
+    <text x="104" y="424" fill="#d29922" font-size="22">  └─ malicious postinstall in dep published 2h ago (no CVE)</text>
+  </g>
+  <text x="72" y="528" font-size="40" font-weight="800" fill="#e6edf3">"We have CodeQL &amp; Dependabot" isn't</text>
+  <text x="72" y="576" font-size="40" font-weight="800" fill="#e6edf3">supply-chain security. <tspan fill="#3fb950">vu1nz is.</tspan></text>
+  <text x="1128" y="600" font-size="22" fill="#6e7681" text-anchor="end">vu1nz.com · free · MIT-licensed</text>
+</svg>
